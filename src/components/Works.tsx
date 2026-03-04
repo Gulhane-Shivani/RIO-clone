@@ -25,6 +25,18 @@ const projects = [
         image: '/w4.jpg',
         color: 'from-rio-orange to-rio-orange-dark',
         category: 'Marketing Platform'
+    },
+    {
+        title: 'Zen Workspace',
+        image: '/w1.png',
+        color: 'from-rio-purple to-rio-pink',
+        category: 'UI/UX Design'
+    },
+    {
+        title: 'Apex Logistics',
+        image: '/w2.png',
+        color: 'from-rio-green to-rio-purple',
+        category: 'Brand Identity'
     }
 ];
 
